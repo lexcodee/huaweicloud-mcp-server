@@ -6,6 +6,8 @@
 
 **English** | [中文](README.zh.md)
 
+The official MCP Server of Huawei Cloud has been released. This project is no longer maintained. Please refer to the official MCP Server of Huawei Cloud：https://github.com/huaweicloud-samples/iaas-mcp-server/tree/main
+
 One MCP Server for all Huawei Cloud services. Agents connect to **one URL** and access every enabled cloud service tool. Enable only the services you need, secure production with JWT auth, and add new cloud services with **zero Agent-side config change**.
 
 **Why unified?** Without this server, each Huawei Cloud service needs its own MCP entry — 8+ servers to configure, update, and maintain. With this server, the Agent configures **one** entry, forever. New services appear as additional tools (`obs_*`, `rds_*`, …) with no Agent-side change.
