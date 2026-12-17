@@ -6,6 +6,8 @@
 
 [English](README.md) | **中文**
 
+华为云官方MCP Server已发布，本项目停止维护，请参考华为云官方MCP Server：https://github.com/huaweicloud-samples/iaas-mcp-server/tree/main
+
 一个 MCP Server 覆盖全部华为云服务。Agent 只需对接 **一个 URL**，即可访问所有已启用的云服务工具。按需启动服务子集，JWT 鉴权保障生产安全，新增云服务无需 Agent 侧任何配置变更。
 
 **为什么统一？** 没有此 Server 时，每个华为云服务需要独立的 MCP 条目——8+ 个 Server 要配置、更新、维护。使用此 Server 后，Agent 只需配置**一个**条目，永久不变。新服务以新工具名（`obs_*`、`rds_*`、…）自动出现，无需 Agent 侧任何变更。
